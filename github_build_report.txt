@@ -1,0 +1,180 @@
+Thermal Voices GitHub final build report
+========================================================================
+Source: C:\Users\86191\Desktop\thermal-voices-github-clean_20260611_123158
+Output: C:\Users\86191\Desktop\thermal-voices-github-upload-final_20260613_165400
+
+Copied files: 83
+Skipped files: 62
+Attention scene PNG count: 24
+
+Copied source size: 88.54 MB
+Final folder size: 29.46 MB
+Images before: 85.57 MB
+Images after: 26.17 MB
+Image savings: 59.39 MB
+
+Oversized files
+------------------------------------------------------------------------
+None
+
+Missing local references
+------------------------------------------------------------------------
+assets/attention_scenes/attention_scenes_index.json -> E11 Everyday thermal sensation statements.bmp
+assets/attention_scenes/attention_scenes_index.json -> E12 Interpreting thermal feel.bmp
+assets/attention_scenes/attention_scenes_index.json -> E21 Nighttime heat & sleep disruption.bmp
+assets/attention_scenes/attention_scenes_index.json -> E22 Home life & everyday companionship cooling.bmp
+assets/attention_scenes/attention_scenes_index.json -> E23 Work & commute.bmp
+assets/attention_scenes/attention_scenes_index.json -> E24 Personal outdoor activity experience.bmp
+assets/attention_scenes/attention_scenes_index.json -> E25 Organized events & mass-activity heat experience.bmp
+assets/attention_scenes/attention_scenes_index.json -> E31 Affective coping.bmp
+assets/attention_scenes/attention_scenes_index.json -> E32.bmp
+assets/attention_scenes/attention_scenes_index.json -> E33 Consumptive cooling.bmp
+assets/attention_scenes/attention_scenes_index.json -> H11 Vulnerable populations at risk.bmp
+assets/attention_scenes/attention_scenes_index.json -> H12 Animal health risk.bmp
+assets/attention_scenes/attention_scenes_index.json -> H21 Individual physical health outcomes.bmp
+assets/attention_scenes/attention_scenes_index.json -> H22 Individual mental health risk & burden.bmp
+assets/attention_scenes/attention_scenes_index.json -> H31 Populationsystem health burden.bmp
+assets/attention_scenes/attention_scenes_index.json -> H41 Health warnings & preventive advice.bmp
+assets/attention_scenes/attention_scenes_index.json -> S11 Structural inequality & climate justice framing.bmp
+assets/attention_scenes/attention_scenes_index.json -> S21 Urban planning shaping heat exposure & cooling conditions.bmp
+assets/attention_scenes/attention_scenes_index.json -> S22 Power gridenergy system vulnerability & response.bmp
+assets/attention_scenes/attention_scenes_index.json -> S31 Institutional heat response & urban operations.bmp
+assets/attention_scenes/attention_scenes_index.json -> S41 Climate change attribution framing.bmp
+assets/attention_scenes/attention_scenes_index.json -> S42 Climate controversycontestation framing.bmp
+assets/attention_scenes/attention_scenes_index.json -> S43 Long-term climateseasonal background framing.bmp
+assets/attention_scenes/attention_scenes_index.json -> S44 Extreme heat & compound extremes framing.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E11 Everyday thermal sensation statements.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E12 Interpreting thermal feel.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E21 Nighttime heat & sleep disruption.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E22 Home life & everyday companionship cooling.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E23 Work & commute.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E24 Personal outdoor activity experience.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E25 Organized events & mass-activity heat experience.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E31 Affective coping.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E32.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> E33 Consumptive cooling.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> H11 Vulnerable populations at risk.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> H12 Animal health risk.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> H21 Individual physical health outcomes.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> H22 Individual mental health risk & burden.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> H31 Populationsystem health burden.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> H41 Health warnings & preventive advice.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S11 Structural inequality & climate justice framing.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S21 Urban planning shaping heat exposure & cooling conditions.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S22 Power gridenergy system vulnerability & response.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S31 Institutional heat response & urban operations.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S41 Climate change attribution framing.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S42 Climate controversycontestation framing.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S43 Long-term climateseasonal background framing.bmp
+assets/attention_scenes/attention_scenes_manifest.js -> S44 Extreme heat & compound extremes framing.bmp
+index.html -> [XLP clean scene2] failed to load data/city_summary.inline.js
+index.html -> observed-association-color-patch.js
+index.html -> scene2-borderless-final.css?v=restore_static_global_20260612_151509
+index.html -> scene2-final.css?v=restore_static_global_20260612_151509
+index.html -> scene2-safe.css?v=restore_static_global_20260612_151509
+index.html -> scene2-title-size.css?v=restore_static_global_20260612_151509
+index.html -> scene4-mechanism.js?v=restore_static_global_20260612_151509
+index.html -> scene4-switch.js?v=restore_static_global_20260612_151509
+index.html -> scene5-city-implications.js?v=citydata_20260607_125930
+index.html -> scene5-driver-signal.js?v=restore_scene5_20260612_210240
+scene3b-attention-scene.js -> assets/main scene.png?v=mainfix_20260612_205421
+vendor/three.min.js -> THREE.LensFlare has been moved to /examples/jsm/objects/Lensflare.js
+vendor/three.min.js -> THREE.SceneUtils has been moved to /examples/jsm/utils/SceneUtils.js
+vendor/three.min.js -> image/jpeg",.6)):e.toDataURL("image/png
+vendor/three.min.js -> t
+
+Largest files
+------------------------------------------------------------------------
+     1.75 MB  index.html
+     1.29 MB  assets/atlas_slides/_old_intro_slides_backup_20260612_134657/slide_02_heat_health.png
+     1.24 MB  assets/atlas_slides/slide_02_heat_health.png
+     1.24 MB  assets/atlas_slides/Heat & health.png
+     1.18 MB  assets/atlas_slides/_old_intro_slides_backup_20260612_134657/slide_01_physical_heat.png
+     1.13 MB  assets/atlas_slides/slide_01_physical_heat.png
+     1.13 MB  assets/atlas_slides/Physical heat.png
+     1.08 MB  assets/atlas_slides/_old_intro_slides_backup_20260612_134657/slide_03_heat_perception.png
+     1.02 MB  assets/atlas_slides/slide_03_heat_perception.png
+     1.02 MB  assets/atlas_slides/Heat perception.png
+   987.60 KB  assets/attention_scene_backup_before_replace_20260612_204143/main scene.png
+   589.30 KB  vendor/three.min.js
+   445.33 KB  assets/attention_scenes/H31.png
+   444.14 KB  assets/attention_scenes/S31.png
+   443.83 KB  assets/attention_scenes/H11.png
+   441.63 KB  assets/attention_scenes/E31.png
+   440.90 KB  assets/attention_scenes/H41.png
+   439.04 KB  assets/attention_scenes/S21.png
+   437.42 KB  assets/attention_scenes/S44.png
+   437.29 KB  assets/attention_scenes/E33.png
+   435.22 KB  assets/attention_scenes/S41.png
+   432.04 KB  assets/attention_scenes/S22.png
+   431.01 KB  assets/attention_scenes/S43.png
+   429.45 KB  assets/attention_scenes/S42.png
+   426.79 KB  assets/attention_scenes/H21.png
+   425.81 KB  assets/attention_scenes/E12.png
+   423.52 KB  assets/attention_scenes/H22.png
+   421.26 KB  assets/attention_scenes/E23.png
+   418.44 KB  assets/attention_scenes/E21.png
+   415.18 KB  assets/attention_scenes/H12.png
+
+Optimized images
+------------------------------------------------------------------------
+assets/hero_title_dotmatrix.png | 317.98 KB -> 14.51 KB
+assets/main scene.png | 2.05 MB -> 304.74 KB
+assets/texture1_clean_2048.jpg | 247.19 KB -> 211.81 KB
+assets/atlas_slides/Heat & health.png | 3.29 MB -> 1.24 MB
+assets/atlas_slides/Heat perception.png | 2.39 MB -> 1.02 MB
+assets/atlas_slides/Physical heat.png | 2.72 MB -> 1.13 MB
+assets/atlas_slides/slide_01_physical_heat.png | 2.72 MB -> 1.13 MB
+assets/atlas_slides/slide_02_heat_health.png | 3.29 MB -> 1.24 MB
+assets/atlas_slides/slide_03_heat_perception.png | 2.39 MB -> 1.02 MB
+assets/atlas_slides/_old_intro_slides_backup_20260612_134657/slide_01_physical_heat.png | 2.81 MB -> 1.18 MB
+assets/atlas_slides/_old_intro_slides_backup_20260612_134657/slide_02_heat_health.png | 3.42 MB -> 1.29 MB
+assets/atlas_slides/_old_intro_slides_backup_20260612_134657/slide_03_heat_perception.png | 2.46 MB -> 1.08 MB
+assets/attention_scenes/E11.png | 3.77 MB -> 267.09 KB
+assets/attention_scenes/E12.png | 1.63 MB -> 425.81 KB
+assets/attention_scenes/E21.png | 1.70 MB -> 418.44 KB
+assets/attention_scenes/E22.png | 4.30 MB -> 177.98 KB
+assets/attention_scenes/E23.png | 1.57 MB -> 421.26 KB
+assets/attention_scenes/E24.png | 1.85 MB -> 401.86 KB
+assets/attention_scenes/E25.png | 1.84 MB -> 404.41 KB
+assets/attention_scenes/E31.png | 1.78 MB -> 441.63 KB
+assets/attention_scenes/E32.png | 1.36 MB -> 169.54 KB
+assets/attention_scenes/E33.png | 1.53 MB -> 437.29 KB
+assets/attention_scenes/H11.png | 1.82 MB -> 443.83 KB
+assets/attention_scenes/H12.png | 1.71 MB -> 415.18 KB
+assets/attention_scenes/H21.png | 1.66 MB -> 426.79 KB
+assets/attention_scenes/H22.png | 1.64 MB -> 423.52 KB
+assets/attention_scenes/H31.png | 1.39 MB -> 445.33 KB
+assets/attention_scenes/H41.png | 1.78 MB -> 440.90 KB
+assets/attention_scenes/S11.png | 1.67 MB -> 412.12 KB
+assets/attention_scenes/S21.png | 1.80 MB -> 439.04 KB
+assets/attention_scenes/S22.png | 1.28 MB -> 432.04 KB
+assets/attention_scenes/S31.png | 1.36 MB -> 444.14 KB
+assets/attention_scenes/S41.png | 1.41 MB -> 435.22 KB
+assets/attention_scenes/S42.png | 1.50 MB -> 429.45 KB
+assets/attention_scenes/S43.png | 1.51 MB -> 431.01 KB
+assets/attention_scenes/S44.png | 1.52 MB -> 437.42 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E11.png | 488.01 KB -> 228.63 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E12.png | 465.86 KB -> 205.36 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E21.png | 464.62 KB -> 201.42 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E23.png | 508.24 KB -> 206.95 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E24.png | 536.11 KB -> 217.69 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E25.png | 552.71 KB -> 227.50 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E31.png | 533.95 KB -> 218.24 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E32.png | 476.32 KB -> 210.01 KB
+assets/attention_scene_backup_before_replace_20260612_204143/E33.png | 465.88 KB -> 217.32 KB
+assets/attention_scene_backup_before_replace_20260612_204143/H11.png | 508.84 KB -> 234.59 KB
+assets/attention_scene_backup_before_replace_20260612_204143/H12.png | 500.25 KB -> 226.72 KB
+assets/attention_scene_backup_before_replace_20260612_204143/H21.png | 495.77 KB -> 226.97 KB
+assets/attention_scene_backup_before_replace_20260612_204143/H22.png | 511.57 KB -> 227.27 KB
+assets/attention_scene_backup_before_replace_20260612_204143/H31.png | 505.30 KB -> 222.49 KB
+assets/attention_scene_backup_before_replace_20260612_204143/H41.png | 509.79 KB -> 233.25 KB
+assets/attention_scene_backup_before_replace_20260612_204143/main scene.png | 2.75 MB -> 987.60 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S11.png | 579.15 KB -> 226.24 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S21.png | 533.51 KB -> 224.49 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S22.png | 484.30 KB -> 218.44 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S31.png | 493.01 KB -> 224.47 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S41.png | 478.26 KB -> 219.41 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S42.png | 518.18 KB -> 211.73 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S43.png | 492.18 KB -> 222.73 KB
+assets/attention_scene_backup_before_replace_20260612_204143/S44.png | 477.84 KB -> 226.20 KB
